@@ -1,6 +1,6 @@
 services:
   mosquitto:
-    image: eclipse-mosquitto:2.0.20
+    image: eclipse-mosquitto:2.0.23@sha256:6a332cc7a8dbe011cbc076180cbb76b37c6f0f55809682ea08e7980ef0112ad9
     ports:
       - "1883:1883"
       - "8883:8883"
@@ -9,7 +9,7 @@ services:
       - ./certs:/mosquitto/certs:ro
 
   cdn:
-    image: nginx:1.27-alpine
+    image: nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
     ports:
       - "443:443"
     volumes:
